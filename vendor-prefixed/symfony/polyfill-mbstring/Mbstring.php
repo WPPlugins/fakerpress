@@ -8,8 +8,7 @@
  * For the full copyright and license information, please view the LICENSE
  * file that was distributed with this source code.
  *
- * Modified by bordoni on 20-April-2024 using Strauss.
- * @see https://github.com/BrianHenryIE/strauss
+ * Modified by Gustavo Bordoni on 21-April-2024 using {@see https://github.com/BrianHenryIE/strauss}.
  */
 
 namespace FakerPress\ThirdParty\Symfony\Polyfill\Mbstring;
@@ -367,7 +366,7 @@ final class Mbstring
             return false;
         }
 
-        throw new \FakerPress_ThirdParty_ValueError(sprintf('Argument #1 ($encoding) must be a valid encoding, "%s" given', $encoding));
+        throw new \ValueError(sprintf('Argument #1 ($encoding) must be a valid encoding, "%s" given', $encoding));
     }
 
     public static function mb_language($lang = null)
@@ -388,7 +387,7 @@ final class Mbstring
             return false;
         }
 
-        throw new \FakerPress_ThirdParty_ValueError(sprintf('Argument #1 ($language) must be a valid language, "%s" given', $lang));
+        throw new \ValueError(sprintf('Argument #1 ($language) must be a valid language, "%s" given', $lang));
     }
 
     public static function mb_list_encodings()
@@ -557,7 +556,7 @@ final class Mbstring
                 return false;
             }
 
-            throw new \FakerPress_ThirdParty_ValueError('Argument #2 ($length) must be greater than 0');
+            throw new \ValueError('Argument #2 ($length) must be greater than 0');
         }
 
         if (null === $encoding) {
@@ -610,7 +609,7 @@ final class Mbstring
             return false;
         }
 
-        throw new \FakerPress_ThirdParty_ValueError('Argument #1 ($substitute_character) must be "none", "long", "entity" or a valid codepoint');
+        throw new \ValueError('Argument #1 ($substitute_character) must be "none", "long", "entity" or a valid codepoint');
     }
 
     public static function mb_substr($s, $start, $length = null, $encoding = null)

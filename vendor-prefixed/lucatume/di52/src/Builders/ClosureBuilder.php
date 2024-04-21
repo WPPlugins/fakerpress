@@ -5,8 +5,7 @@
  * @package lucatume\DI52
  *
  * @license GPL-3.0
- * Modified by bordoni on 20-April-2024 using Strauss.
- * @see https://github.com/BrianHenryIE/strauss
+ * Modified by Gustavo Bordoni on 21-April-2024 using {@see https://github.com/BrianHenryIE/strauss}.
  */
 
 namespace FakerPress\ThirdParty\lucatume\DI52\Builders;
