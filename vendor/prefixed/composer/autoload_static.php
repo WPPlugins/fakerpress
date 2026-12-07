@@ -4,7 +4,7 @@
 
 namespace FakerPress\ThirdParty\Composer\Autoload;
 
-class ComposerStaticInitfc77f18292691722bbd6e2ef38594a62
+class ComposerStaticInitfd7bb0788ae73d790c2b4ab411f339ef
 {
     public static $files = array (
         'e1c06b806d790137c2e308c256e229f9' => __DIR__ . '/..' . '/symfony/deprecation-contracts/function.php',
@@ -586,9 +586,9 @@ class ComposerStaticInitfc77f18292691722bbd6e2ef38594a62
     public static function getInitializer(ClassLoader $loader)
     {
         return \Closure::bind(function () use ($loader) {
-            $loader->prefixLengthsPsr4 = ComposerStaticInitfc77f18292691722bbd6e2ef38594a62::$prefixLengthsPsr4;
-            $loader->prefixDirsPsr4 = ComposerStaticInitfc77f18292691722bbd6e2ef38594a62::$prefixDirsPsr4;
-            $loader->classMap = ComposerStaticInitfc77f18292691722bbd6e2ef38594a62::$classMap;
+            $loader->prefixLengthsPsr4 = ComposerStaticInitfd7bb0788ae73d790c2b4ab411f339ef::$prefixLengthsPsr4;
+            $loader->prefixDirsPsr4 = ComposerStaticInitfd7bb0788ae73d790c2b4ab411f339ef::$prefixDirsPsr4;
+            $loader->classMap = ComposerStaticInitfd7bb0788ae73d790c2b4ab411f339ef::$classMap;
 
         }, null, ClassLoader::class);
     }

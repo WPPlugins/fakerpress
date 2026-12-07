@@ -28,11 +28,6 @@ class Meta extends Abstract_Module {
 		FakerPress\ThirdParty\Faker\Provider\Lorem::class,
 		FakerPress\ThirdParty\Faker\Provider\DateTime::class,
 		FakerPress\Provider\HTML::class,
-		FakerPress\ThirdParty\Faker\Provider\Internet::class,
-		FakerPress\ThirdParty\Faker\Provider\UserAgent::class,
-		FakerPress\ThirdParty\Faker\Provider\en_US\Company::class,
-		FakerPress\ThirdParty\Faker\Provider\en_US\Address::class,
-		FakerPress\ThirdParty\Faker\Provider\en_US\Person::class,
 	];
 
 
@@ -225,14 +220,16 @@ class Meta extends Abstract_Module {
 	}
 
 	/**
-	 * Not implemented for meta values.
+	 * Not implemented for meta values, so it fetches nothing.
 	 *
-	 * The body is empty, so calling it raises a TypeError for the missing array return.
+	 * @since 0.11.0 Returns an empty array instead of raising a TypeError.
 	 *
 	 * @param array $args Unused.
+	 *
+	 * @return array Always empty.
 	 */
 	public static function fetch( array $args = [] ): array {
-		// TODO: Implement fetch() method.
+		return [];
 	}
 
 	/**

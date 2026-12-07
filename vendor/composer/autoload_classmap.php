@@ -8,6 +8,7 @@ $baseDir = dirname($vendorDir);
 return array(
     'Composer\\InstalledVersions' => $vendorDir . '/composer/InstalledVersions.php',
     'FakerPress\\Admin' => $baseDir . '/src/FakerPress/Admin.php',
+    'FakerPress\\Admin\\Erase_Count' => $baseDir . '/src/FakerPress/Admin/Erase_Count.php',
     'FakerPress\\Admin\\Menu' => $baseDir . '/src/FakerPress/Admin/Menu.php',
     'FakerPress\\Admin\\View\\Abstract_View' => $baseDir . '/src/FakerPress/Admin/View/Abstract_View.php',
     'FakerPress\\Admin\\View\\Attachment_View' => $baseDir . '/src/FakerPress/Admin/View/Attachment_View.php',
@@ -17,6 +18,7 @@ return array(
     'FakerPress\\Admin\\View\\Factory' => $baseDir . '/src/FakerPress/Admin/View/Factory.php',
     'FakerPress\\Admin\\View\\Interface_View' => $baseDir . '/src/FakerPress/Admin/View/Interface_View.php',
     'FakerPress\\Admin\\View\\Post_View' => $baseDir . '/src/FakerPress/Admin/View/Post_View.php',
+    'FakerPress\\Admin\\View\\Scramble_View' => $baseDir . '/src/FakerPress/Admin/View/Scramble_View.php',
     'FakerPress\\Admin\\View\\Settings_View' => $baseDir . '/src/FakerPress/Admin/View/Settings_View.php',
     'FakerPress\\Admin\\View\\Term_View' => $baseDir . '/src/FakerPress/Admin/View/Term_View.php',
     'FakerPress\\Admin\\View\\User_View' => $baseDir . '/src/FakerPress/Admin/View/User_View.php',
@@ -47,6 +49,7 @@ return array(
     'FakerPress\\Provider\\HTML' => $baseDir . '/src/FakerPress/Provider/HTML.php',
     'FakerPress\\Provider\\Image\\LoremPicsum' => $baseDir . '/src/FakerPress/Provider/Image/LoremPicsum.php',
     'FakerPress\\Provider\\Image\\Placeholder' => $baseDir . '/src/FakerPress/Provider/Image/Placeholder.php',
+    'FakerPress\\Provider\\Lorem_Text' => $baseDir . '/src/FakerPress/Provider/Lorem_Text.php',
     'FakerPress\\Provider\\Text\\Base' => $baseDir . '/src/FakerPress/Provider/Text/Base.php',
     'FakerPress\\Provider\\WP_Attachment' => $baseDir . '/src/FakerPress/Provider/WP_Attachment.php',
     'FakerPress\\Provider\\WP_Comment' => $baseDir . '/src/FakerPress/Provider/WP_Comment.php',

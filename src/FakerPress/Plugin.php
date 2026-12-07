@@ -25,7 +25,7 @@ class Plugin {
 	 *
 	 * @var string
 	 */
-	public const VERSION = '0.10.3';
+	public const VERSION = '0.11.0';
 
 	/**
 	 * @since 0.6.0
@@ -175,6 +175,7 @@ class Plugin {
 		require_once $this->plugin_path . 'src' . DIRECTORY_SEPARATOR . 'functions' . DIRECTORY_SEPARATOR . 'conditionals.php';
 		require_once $this->plugin_path . 'src' . DIRECTORY_SEPARATOR . 'functions' . DIRECTORY_SEPARATOR . 'sorting.php';
 		require_once $this->plugin_path . 'src' . DIRECTORY_SEPARATOR . 'functions' . DIRECTORY_SEPARATOR . 'assets.php';
+		require_once $this->plugin_path . 'src' . DIRECTORY_SEPARATOR . 'functions' . DIRECTORY_SEPARATOR . 'locale.php';
 	}
 
 	/**
@@ -212,7 +213,6 @@ class Plugin {
 
 		register( Module\Factory::class );
 		register( Admin\View\Factory::class );
-		register( Fields\Factory::class );
 	}
 
 	/**

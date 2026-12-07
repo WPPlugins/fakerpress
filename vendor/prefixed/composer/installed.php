@@ -2,9 +2,9 @@
   'root' => 
   array (
     'name' => 'bordoni/fakerpress',
-    'pretty_version' => '0.10.3',
-    'version' => '0.10.3.0',
-    'reference' => '789936c41b975c109558288d8f94b984919806f2',
+    'pretty_version' => '0.11.0',
+    'version' => '0.11.0.0',
+    'reference' => '3dc4456646a12d335b278d974b2f461767b748bc',
     'type' => 'wordpress-plugin',
     'install_path' => __DIR__ . '/../',
     'aliases' => 
